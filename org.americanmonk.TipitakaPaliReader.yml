@@ -40,8 +40,8 @@ modules:
         fi
     sources:
       - type: archive
-        url: https://github.com/bksubhuti/tipitaka-pali-reader/releases/download/v3.1.8%2B139/tpr_139.tar.gz
-        sha256: a4df8b3b35baa05c1cd0f6489e2bcf9cac878d26ddd1bb2cc83e70fee2404093
+        url: https://github.com/bksubhuti/tipitaka-pali-reader/releases/download/v3.1.11%2B142/tpr_142.tar.gz
+        sha256: 826715b39ddbce1251062126bf8da4577720265c6317ac5e89d6d99f1d38f68e
         strip-components: 0
         dest: tpr
 
