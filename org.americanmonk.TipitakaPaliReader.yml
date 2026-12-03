@@ -12,10 +12,6 @@ finish-args:
   - --share=network
   - --filesystem=xdg-documents
   - --filesystem=xdg-download
-  # TPR Research for ChatGPT (Codex) and Gemini (Antigravity): TPR writes the
-  # TPR Research server's address into each app's settings file.
-  - --filesystem=~/.codex:create
-  - --filesystem=~/.gemini/config:create
 modules:
   - name: tipitaka_pali_reader
     buildsystem: simple
@@ -44,8 +40,8 @@ modules:
         fi
     sources:
       - type: archive
-        url: https://github.com/bksubhuti/tipitaka-pali-reader/releases/download/v3.1.10%2B141/tpr_141.tar.gz
-        sha256: 8ffb2fe069a10f3cbc0a53145552ee22751815c34e4ddec3e55191991afc891d
+        url: https://github.com/bksubhuti/tipitaka-pali-reader/releases/download/v3.1.11%2B142/tpr_142.tar.gz
+        sha256: 826715b39ddbce1251062126bf8da4577720265c6317ac5e89d6d99f1d38f68e
         strip-components: 0
         dest: tpr
 
